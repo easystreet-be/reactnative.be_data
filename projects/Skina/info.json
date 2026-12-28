@@ -1,0 +1,17 @@
+{
+  "name": "Skina",
+  "description": "Skina analyses a selfie by facial zone, suggests skincare ingredients and helps you track changes in your skin over time.",
+  "publisher": "Easy Street",
+  "developers": [
+    {
+      "githubUserName": "easystreet-be"
+    }
+  ],
+  "releaseData": "2026-03-01",
+  "links": {
+    "appstore": "https://apps.apple.com/be/app/skina-skin-analysis/id6759066304",
+    "playstore": "https://play.google.com/store/apps/details?id=com.getskina.app",
+    "website": "https://getskina.com/",
+    "marketingWebsite": "https://www.easystreet.be/work/skina"
+  }
+}

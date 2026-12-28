@@ -1,0 +1,17 @@
+{
+  "name": "Reframe",
+  "description": "Reframe is a journal for working through negative thoughts. It helps you spot thinking traps, consider a more balanced view and recognise recurring patterns.",
+  "publisher": "Easy Street",
+  "developers": [
+    {
+      "githubUserName": "easystreet-be"
+    }
+  ],
+  "releaseData": "2026-10-25",
+  "links": {
+    "appstore": "https://apps.apple.com/be/app/reframe-cbt-anxiety-journal/id6821332923",
+    "playstore": "https://play.google.com/store/apps/details?id=be.easystreet.reframe",
+    "website": "https://reframe.easystreet.be/",
+    "marketingWebsite": "https://www.easystreet.be/work/reframe"
+  }
+}

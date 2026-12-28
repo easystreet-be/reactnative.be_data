@@ -1,0 +1,8 @@
+{
+  "name": "publiq",
+  "description": "publiq is a Flemish non-profit that encourages people to take part in culture and leisure. It runs UiTPAS.",
+  "useLogoInsteadOfTextTitle": false,
+  "links": {
+    "website": "https://www.publiq.be/"
+  }
+}

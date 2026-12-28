@@ -1,0 +1,16 @@
+{
+  "name": "CONNEXT",
+  "description": "Guests at the CONNEXT film and TV event in Antwerp could browse projects, rate pitches and plan their day. Easy Street built the app for Fabrique Fantastique.",
+  "publisher": "Fabrique Fantastique",
+  "developers": [
+    {
+      "githubUserName": "easystreet-be",
+      "companyName": "Easy Street"
+    }
+  ],
+  "releaseData": "2022-09-14",
+  "links": {
+    "playstore": "https://play.google.com/store/apps/details?id=be.connext.app",
+    "marketingWebsite": "https://www.easystreet.be/work/connext"
+  }
+}

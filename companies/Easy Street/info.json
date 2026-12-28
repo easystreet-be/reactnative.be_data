@@ -1,0 +1,8 @@
+{
+  "name": "Easy Street",
+  "description": "Easy Street is a mobile app studio in Hasselt, Belgium. It builds React Native apps for clients and publishes its own products for iOS and Android.",
+  "useLogoInsteadOfTextTitle": false,
+  "links": {
+    "website": "https://www.easystreet.be/"
+  }
+}

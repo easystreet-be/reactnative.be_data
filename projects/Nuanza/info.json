@@ -1,0 +1,17 @@
+{
+  "name": "Nuanza",
+  "description": "Nuanza uses a portrait taken in daylight to identify your colour season and suggest a palette of makeup shades.",
+  "publisher": "Easy Street",
+  "developers": [
+    {
+      "githubUserName": "easystreet-be"
+    }
+  ],
+  "releaseData": "2026-11-06",
+  "links": {
+    "appstore": "https://apps.apple.com/be/app/nuanza-makeup-colour-analysis/id6821344351",
+    "playstore": "https://play.google.com/store/apps/details?id=be.easystreet.nuanza",
+    "website": "https://nuanza.easystreet.be/",
+    "marketingWebsite": "https://www.easystreet.be/work/nuanza"
+  }
+}

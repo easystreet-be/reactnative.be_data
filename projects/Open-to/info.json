@@ -1,0 +1,17 @@
+{
+  "name": "Open-to",
+  "description": "Find an available bike locker on the map, start a rental and unlock it with your phone. Easy Street built Open-to for Wolters-MABEG.",
+  "publisher": "Wolters-MABEG",
+  "developers": [
+    {
+      "githubUserName": "easystreet-be",
+      "companyName": "Easy Street"
+    }
+  ],
+  "releaseData": "2024-05-28",
+  "links": {
+    "appstore": "https://apps.apple.com/be/app/open-to/id6499463153",
+    "playstore": "https://play.google.com/store/apps/details?id=eu.woltersmabeg.opento",
+    "marketingWebsite": "https://www.easystreet.be/work/open-to"
+  }
+}
