@@ -1,0 +1,17 @@
+{
+  "name": "Djlingo",
+  "description": "Learn to DJ by tapping along to the beat. Short lessons teach you to count bars, recognise phrases and work out a track’s tempo.",
+  "publisher": "Easy Street",
+  "developers": [
+    {
+      "githubUserName": "easystreet-be"
+    }
+  ],
+  "releaseData": "2026-11-02",
+  "links": {
+    "appstore": "https://apps.apple.com/be/app/djlingo-learn-to-dj/id6826333244",
+    "playstore": "https://play.google.com/store/apps/details?id=com.easystreet.djlingo",
+    "website": "https://djlingo.app/",
+    "marketingWebsite": "https://www.easystreet.be/work/djlingo"
+  }
+}

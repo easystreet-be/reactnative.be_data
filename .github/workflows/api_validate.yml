@@ -9,12 +9,11 @@ jobs:
   validate:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@v7
       - uses: dart-lang/setup-dart@v1
+        with:
+          sdk: "2.19.6"
 
-      - name: Install dependencies
-        working-directory: .github/workflows/scripts/dart/api_validate
-        run: dart pub get
       - name: Install dependencies (api_validate)
         working-directory: .github/workflows/scripts/dart/api_validate
         run: dart pub get
