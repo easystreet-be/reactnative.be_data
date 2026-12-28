@@ -1,0 +1,17 @@
+{
+  "name": "Xtra",
+  "description": "The Colruyt Group customer app, with a digital loyalty card, mobile payments and personal discounts.",
+  "publisher": "Colruyt Group",
+  "developers": [
+    {
+      "githubUserName": "inthepocket",
+      "companyName": "In The Pocket"
+    }
+  ],
+  "releaseData": "2017-03-31",
+  "links": {
+    "appstore": "https://apps.apple.com/be/app/xtra/id1118862745",
+    "playstore": "https://play.google.com/store/apps/details?id=be.colruyt.xtra",
+    "website": "https://www.mijnxtra.be/"
+  }
+}

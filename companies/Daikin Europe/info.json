@@ -1,0 +1,8 @@
+{
+  "name": "Daikin Europe",
+  "description": "Daikin Europe supplies heating, cooling and ventilation systems. Onecta is its app for connected units.",
+  "useLogoInsteadOfTextTitle": false,
+  "links": {
+    "website": "https://www.daikin.eu/"
+  }
+}

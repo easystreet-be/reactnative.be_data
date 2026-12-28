@@ -1,0 +1,17 @@
+{
+  "name": "UiTPAS",
+  "description": "Collect points at cultural and leisure activities by scanning a QR code, then exchange them for benefits.",
+  "publisher": "publiq",
+  "developers": [
+    {
+      "githubUserName": "icapps",
+      "companyName": "icapps"
+    }
+  ],
+  "releaseData": "2022-12-13",
+  "links": {
+    "appstore": "https://apps.apple.com/be/app/uitpas-app/id1658556470",
+    "playstore": "https://play.google.com/store/apps/details?id=com.publiq.uitpas",
+    "website": "https://www.uitpas.be/"
+  }
+}

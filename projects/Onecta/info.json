@@ -1,0 +1,17 @@
+{
+  "name": "Onecta",
+  "description": "Monitor and control connected Daikin heat pumps, gas boilers and air conditioning from your phone.",
+  "publisher": "Daikin Europe",
+  "developers": [
+    {
+      "githubUserName": "inthepocket",
+      "companyName": "In The Pocket"
+    }
+  ],
+  "releaseData": "2020-02-03",
+  "links": {
+    "appstore": "https://apps.apple.com/be/app/onecta/id1474811586",
+    "playstore": "https://play.google.com/store/apps/details?id=com.daikineurope.online.controller",
+    "website": "https://www.daikin.eu/en_us/product-group/control-systems/onecta.html"
+  }
+}
